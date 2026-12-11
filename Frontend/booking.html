@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Slot | FacilityBook</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">FacilityBook</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="booking-section">
+
+        <div class="booking-card">
+            <h1>Book Your Slot</h1>
+            <p>Select your preferred date and time.</p>
+
+            <form id="bookingForm">
+
+                <label for="facility">Selected Facility</label>
+                <input type="text" id="facility"
+                       placeholder="Selected facility" readonly required>
+
+                <label for="bookingDate">Select Date</label>
+                <input type="date" id="bookingDate" required>
+
+                <label for="timeSlot">Select Time Slot</label>
+                <select id="timeSlot" required>
+                    <option value="">Choose a time slot</option>
+                    <option value="09:00-10:00">09:00 AM - 10:00 AM</option>
+                    <option value="10:00-11:00">10:00 AM - 11:00 AM</option>
+                    <option value="11:00-12:00">11:00 AM - 12:00 PM</option>
+                    <option value="12:00-13:00">12:00 PM - 01:00 PM</option>
+                    <option value="14:00-15:00">02:00 PM - 03:00 PM</option>
+                    <option value="15:00-16:00">03:00 PM - 04:00 PM</option>
+                    <option value="16:00-17:00">04:00 PM - 05:00 PM</option>
+                </select>
+
+                <label for="purpose">Purpose of Booking</label>
+                <textarea id="purpose"
+                          placeholder="Enter booking purpose"
+                          required></textarea>
+
+                <button type="submit">Confirm Booking</button>
+
+            </form>
+
+            <a href="facilities.html" class="back-link">
+                Back to Facilities
+            </a>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 FacilityBook. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

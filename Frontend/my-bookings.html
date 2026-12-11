@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings | FacilityBook</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">FacilityBook</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="facilities.html">Facilities</a>
+            <a href="my-bookings.html">My Bookings</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="my-bookings">
+        <h1>My Bookings</h1>
+        <p>View and manage your facility reservations.</p>
+
+        <div class="booking-table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Facility</th>
+                        <th>Date</th>
+                        <th>Time Slot</th>
+                        <th>Purpose</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookingList">
+                    <!-- Booking records will be loaded here -->
+                </tbody>
+            </table>
+
+            <div id="emptyMessage" class="empty-message">
+                <h3>No Bookings Yet!</h3>
+                <p>You haven't booked any facilities.</p>
+                <a href="facilities.html" class="btn">
+                    Book a Facility
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 FacilityBook. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
