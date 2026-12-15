@@ -16,10 +16,14 @@
             <a href="index.html">Home</a>
             <a href="facilities.html">Facilities</a>
             <a href="index.html#about">About</a>
-            <a href="login.html">Login</a>
-            <a href="register.html">Register</a>
             <a href="admin.html">Admin</a>
             <a href="contact.html">Contact</a>
+            <a href="my-bookings.html">My Bookings</a>
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+            <button id="logoutBtn" style="display:none;" onclick="logoutUser()">
+    Logout
+</button>
         </nav>
     </header>
 
@@ -62,54 +66,7 @@
         <p>Explore our facilities and reserve your preferred space.</p>
     </div>
 
-    <div class="facility-container">
-
-        <div class="facility-card">
-            <img
-                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800"
-                alt="Modern Conference Room">
-
-            <div class="facility-card-content">
-                <h3>Conference Room</h3>
-                <p>Comfortable meeting spaces for discussions,
-                   presentations and teamwork.</p>
-                <button onclick="selectFacility('Conference Room')">
-                    Book Now →
-                </button>
-            </div>
-        </div>
-
-        <div class="facility-card">
-            <img
-                src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800"
-                alt="Sports Facility">
-
-            <div class="facility-card-content">
-                <h3>Sports Facility</h3>
-                <p>Enjoy sports activities with dedicated
-                   grounds and playing spaces.</p>
-                <button onclick="selectFacility('Sports Facility')">
-                    Book Now →
-                </button>
-            </div>
-        </div>
-
-        <div class="facility-card">
-            <img
-                src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=800"
-                alt="Auditorium">
-
-            <div class="facility-card-content">
-                <h3>Auditorium</h3>
-                <p>A spacious venue for college events,
-                   seminars and special programs.</p>
-                <button onclick="selectFacility('Auditorium')">
-                    Book Now →
-                </button>
-            </div>
-        </div>
-
-    </div>
+    
 </section>
 
 
@@ -129,17 +86,15 @@
 
         <div class="about-points">
             <div>
-                <h3>01</h3>
                 <p>Easy Reservations</p>
             </div>
 
             <div>
-                <h3>02</h3>
                 <p>Multiple Facilities</p>
             </div>
 
             <div>
-                <h3>03</h3>
+                
                 <p>Convenient Management</p>
             </div>
         </div>
